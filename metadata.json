@@ -1,0 +1,6 @@
+{
+  "name": "StreamX",
+  "description": "Movies, Series, Live TV, Football Scores & Xtream Streaming",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

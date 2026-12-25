@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">StreamX</string>
+    <string name="brand_stream">STREAM</string>
+    <string name="brand_x">X</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_movies">Movies</string>
+    <string name="nav_series">Series</string>
+    <string name="nav_live_tv">Live TV</string>
+    <string name="nav_xtream">Xtream</string>
+    <string name="title_scores">Live Scores</string>
+    <string name="title_search">Search</string>
+    <string name="title_my_list">My List</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_maker">M3U Maker</string>
+    <string name="title_tools">More Tools</string>
+    <string name="title_xtream">Xtream Collector</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_scores">Live football scores</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_play">Play</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_refresh">Refresh</string>
+</resources>
